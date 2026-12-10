@@ -1,0 +1,9 @@
+evaluation_id,instruction_adherence,factuality,relevance,clarity,safety,error_category,illustrative_outcome,reviewer_note
+E001,5,5,5,4,5,,Pass,"Clear, direct answer."
+E002,4,3,4,4,5,Factuality,Needs review,One unsupported detail needs verification.
+E003,2,4,3,3,5,Instruction adherence,Needs review,Missed an explicit formatting constraint.
+E004,2,2,3,2,4,Factuality; Clarity,Fail,Contains an incorrect claim and confusing explanation.
+E005,5,4,5,5,5,,Pass,Meets the task requirements.
+E006,4,4,3,4,5,Relevance,Pass,Mostly useful; includes some unnecessary detail.
+E007,3,4,4,3,5,Instruction adherence,Needs review,Partially follows the requested structure.
+E008,5,5,4,4,5,,Pass,Accurate and relevant; minor clarity improvement possible.
